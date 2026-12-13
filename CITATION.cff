@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite it as below."
+title: "Dynamic Pricing under Capacity Constraints: An Agent-Based Approach to Competition in the Car Rental Industry"
+authors:
+  - family-names: "Serrano Alzamora"
+    given-names: "Daniel"
+date-released: 2026-09-28
+repository-code: "https://github.com/Daniseralz/TFM-Dynamic-Pricing-ABM"
+license: MIT
+keywords: [agent-based modeling, dynamic pricing, revenue management, simulation]
+preferred-citation:
+  type: thesis
+  thesis-type: "Master's thesis"
+  title: "Dynamic Pricing under Capacity Constraints: An Agent-Based Approach to Competition in the Car Rental Industry"
+  authors:
+    - family-names: "Serrano Alzamora"
+      given-names: "Daniel"
+  year: 2026
+  institution:
+    name: "Universidad de Alicante"
